@@ -1,2 +1,2 @@
-# BETA_HorizonsDeepsea
-Git repository for mod zip download for alpha test of the mod.
+# HorizonsDeepsea
+Git repository for modder.md and wiki
